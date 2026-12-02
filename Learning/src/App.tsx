@@ -1,8 +1,8 @@
-import Learning from "./day-01/Learning"
+import Lab1 from "./day-01/Lab1"
 function App() {
   return (
-    <div>
-      <Learning id={12}>jhdfdhsj</Learning>
+    <div className="bg-cyan-800 h-screen flex items-center justify-center">
+      <Lab1></Lab1>
     </div>
   )
 }

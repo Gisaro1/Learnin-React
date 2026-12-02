@@ -1,0 +1,24 @@
+import { useState } from "react"
+function Lab1() {
+  const [count,setCount] = useState(0)
+  const [text,setText] = useState('')
+  const fullName = 'John Peter'
+  const HandleIncrement = (event:React.MouseEvent) => {
+    event.preventDefault()
+    if(!text.trim()){
+      return;
+    } else if(text.trim() === fullName){
+      setCount(prev => prev + 1)
+    }
+    setText('')
+  }
+  return (
+    <div className="bg-white rounded-md font-mono font-semibold flex flex-col gap-5 p-8">
+      <input type="text" placeholder="username" value={text} onChange={e => setText(e.target.value)} className="bg-amber-300 outline-none p-3 rounded-lg"/>
+      <button type="button" className="bg-lime-500 p-2 rounded-md" onClick={HandleIncrement}>Verify</button>
+      <p className="flex items-center justify-center">{count}</p>
+    </div>
+  )
+}
+
+export default Lab1
