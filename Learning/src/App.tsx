@@ -1,6 +1,9 @@
+import Learning from "./day-01/Learning"
 function App() {
   return (
-    <div>App</div>
+    <div>
+      <Learning id={12}>jhdfdhsj</Learning>
+    </div>
   )
 }
 
