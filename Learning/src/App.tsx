@@ -1,10 +1,10 @@
 // import App1 from "./day-01/App1"
-import App02 from './day-02/App02'
+import AppShell from './day-02/AppShell'
 function App() {
   return (
     <div>
       {/* <App1></App1> */}
-      <App02></App02>
+      <AppShell></AppShell>
     </div>
   )
 }
