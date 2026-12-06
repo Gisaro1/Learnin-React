@@ -1,14 +1,19 @@
-import React, { useState } from "react"
+import { useState,useEffect } from "react"
 function Conter() {
     const [count,setCount] = useState(0)
-    function HandleIncrement(event:React.KeyboardEvent){
-        event.preventDefault()
-        if(event.key === "Enter"){
-            setCount(num => num + 1)
+    useEffect(() => {
+        function HandleIncrease(event:globalThis.KeyboardEvent){
+            if(event.key === "Enter"){
+                setCount(num => num + 1)
+            }
         }
-    }
+        window.addEventListener("keydown",HandleIncrease)
+        return() => {
+            window.removeEventListener("keydown",HandleIncrease)
+        }
+    },[])
   return (
-    <div className=" bg-amber-400 h-screen flex items-center justify-center flex-col gap-5 font-mono" onKeyDown={HandleIncrement} tabIndex={0}>
+    <div className=" bg-amber-400 h-screen flex items-center justify-center flex-col gap-5 font-mono">
     <p className="text-white text-xl">{count}</p>
     </div>
   )
