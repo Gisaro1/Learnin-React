@@ -29,10 +29,12 @@ function App3() {
         setTasks((prev) => prev.map((task) => task.id === id ? {...task,done:!task.done} : task))
     }
   return (
-    <div className="bg-amber-400 h-screen">
-        <FilterBar></FilterBar>
-        <TaskCounter></TaskCounter>
-        <TaskList></TaskList>
+    <div className="bg-amber-400 min-h-screen p-6 text-slate-900">
+        <div className="mx-auto max-w-xl space-y-4 rounded-xl bg-white p-6 shadow">
+          <FilterBar filter = {filter} onfilterChange = {setFilter}></FilterBar>
+          <TaskCounter RemaingTask = {remainingTask}></TaskCounter>
+          <TaskList items = {FilteredItems} onToggleTask = {handleToggles}></TaskList>
+        </div>
     </div>
   )
 }

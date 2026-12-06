@@ -1,7 +1,14 @@
-function TaskCounter() {
-  return (
-    <div>TaskCounter</div>
-  )
+interface TaskCounterProps {
+  remainingCount: number;
+  totalCount: number;
 }
 
-export default TaskCounter
+function TaskCounter({ remainingCount, totalCount }: TaskCounterProps) {
+  return (
+    <p className="text-sm font-medium text-slate-600">
+      {remainingCount} of {totalCount} remaining
+    </p>
+  );
+}
+
+export default TaskCounter;
