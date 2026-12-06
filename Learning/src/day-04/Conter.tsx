@@ -1,20 +1,14 @@
-import { useState } from "react"
+import React, { useState } from "react"
 function Conter() {
     const [count,setCount] = useState(0)
-    const [text,setText] = useState('')
-    function HandleIncrement(event:React.FormEvent){
+    function HandleIncrement(event:React.KeyboardEvent){
         event.preventDefault()
-        if(text){
+        if(event.key === "Enter"){
             setCount(num => num + 1)
-            setText('')
         }
     }
   return (
-    <div className=" bg-amber-400 h-screen flex items-center justify-center flex-col gap-5 font-mono"
-    >
-        <form action="" onSubmit={HandleIncrement}>
-            <input type="text" className="p-3 outline-none cursor-alias bg-white rounded-md" placeholder="try a number ." value={text} onChange={e => setText(e.target.value)} />
-        </form>
+    <div className=" bg-amber-400 h-screen flex items-center justify-center flex-col gap-5 font-mono" onKeyDown={HandleIncrement} tabIndex={0}>
     <p className="text-white text-xl">{count}</p>
     </div>
   )
