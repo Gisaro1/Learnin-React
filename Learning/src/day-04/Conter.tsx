@@ -3,7 +3,8 @@ function Conter() {
     const [count,setCount] = useState(0)
     useEffect(() => {
         function HandleIncrease(event:globalThis.KeyboardEvent){
-            if(event.key === "Enter"){
+            if(event.key === "Enter" || event.code === "Space"){
+                event.preventDefault();
                 setCount(num => num + 1)
             }
         }
