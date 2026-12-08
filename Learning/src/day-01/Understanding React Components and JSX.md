@@ -1,7 +1,7 @@
 Understanding React Components and JSX
 What are the components this are reusable building blocks that are combined to compose the final user interface
 
-What does creatRoot means this is a method that will instruct react React to create a new entry point which will be used to inject
+What does creatRoot means this is a method that will instruct React to create a new entry point which will be used to inject
 the generated user interface into the actual HTML document that will be served to website visitors. 
 
 This render() method tells React which content (i.e., which React component) should be injected into
