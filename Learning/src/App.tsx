@@ -5,8 +5,9 @@
 // // import Sort from "./Sort"
 // import Search from "./day-04/Search"
 // import Fetching from "./day-04/Fetching"
-import Secret from "./day-05/Secret"
+// import Secret from "./day-05/Secret"
 // import Login from "./day-05/Login"
+import App6 from "./day-06/App6"
 function App() {
   return (
     <div>
@@ -18,7 +19,8 @@ function App() {
       {/* <Conter></Conter> */}
       {/* <Sort></Sort> */}
       {/* <Login></Login> */}
-      <Secret></Secret>
+      {/* <Secret></Secret> */}
+      <App6></App6>
     </div>
   )
 }
